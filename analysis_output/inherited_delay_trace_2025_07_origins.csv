@@ -1,0 +1,695 @@
+eva,station_name,origin_code,origin_label,ride_count,latitude,longitude
+08000262,München Ost,34,Signalstoerung,130,48.12744,11.604971
+08000262,München Ost,64,Weichenstoerung,90,48.12744,11.604971
+08098549,Hamburg Hbf,34,Signalstoerung,83,53.552736,10.006909
+08004158,München-Pasing,34,Signalstoerung,72,48.149852,11.461872
+08098549,Hamburg Hbf,31,Bauarbeiten,71,53.552736,10.006909
+08098553,Hamburg-Altona,34,Signalstoerung,66,53.552695,9.935175
+08098105,Frankfurt (Main) Hbf,31,Bauarbeiten,60,50.107145,8.663789
+08000207,Köln Hbf,31,Bauarbeiten,57,50.94303,6.958729
+08004158,München-Pasing,64,Weichenstoerung,57,48.149852,11.461872
+08000096,Stuttgart Hbf,31,Bauarbeiten,56,48.784084,9.181635
+08002041,Frankfurt (Main) Süd,31,Bauarbeiten,50,50.099365,8.686457
+08098263,München Hbf,34,Signalstoerung,47,48.140232,11.558335
+08003368,Köln Messe/Deutz,31,Bauarbeiten,46,50.940874,6.975001
+08002041,Frankfurt (Main) Süd,40,Stellwerksstoerung/-ausfall,45,50.099365,8.686457
+08000261,München Hbf,38,Defekt an der Strecke,44,48.140232,11.558335
+08000302,Plochingen,31,Bauarbeiten,44,48.71308,9.41081
+08098553,Hamburg-Altona,31,Bauarbeiten,43,53.552695,9.935175
+08000105,Frankfurt (Main) Hbf,36,Defekt am Zug,42,50.107145,8.663789
+08098105,Frankfurt (Main) Hbf,40,Stellwerksstoerung/-ausfall,42,50.107145,8.663789
+08002548,Hamburg Dammtor,34,Signalstoerung,42,53.560751,9.989566
+08098096,Stuttgart Hbf,31,Bauarbeiten,42,48.784084,9.181635
+08000261,München Hbf,36,Defekt am Zug,41,48.140232,11.558335
+08003368,Köln Messe/Deutz,34,Signalstoerung,35,50.940874,6.975001
+08003368,Köln Messe/Deutz,38,Defekt an der Strecke,35,50.940874,6.975001
+08098553,Hamburg-Altona,36,Defekt am Zug,34,53.552695,9.935175
+08002549,Hamburg Hbf,36,Defekt am Zug,33,53.552736,10.006909
+08000250,Wiesbaden Hbf,31,Bauarbeiten,33,50.070791,8.243731
+08000207,Köln Hbf,34,Signalstoerung,32,50.94303,6.958729
+08011162,Berlin Ostkreuz,31,Bauarbeiten,31,52.503037,13.469105
+08000207,Köln Hbf,36,Defekt am Zug,31,50.94303,6.958729
+08000098,Essen Hbf,36,Defekt am Zug,30,51.451355,7.014793
+08098549,Hamburg Hbf,36,Defekt am Zug,27,53.552736,10.006909
+08098147,Hamburg-Harburg,34,Signalstoerung,27,53.455908,9.991701
+08098263,München Hbf,64,Weichenstoerung,27,48.140232,11.558335
+08000260,Würzburg Hbf,31,Bauarbeiten,27,49.801796,9.93578
+08098105,Frankfurt (Main) Hbf,38,Defekt an der Strecke,26,50.107145,8.663789
+08000207,Köln Hbf,64,Weichenstoerung,25,50.94303,6.958729
+08003368,Köln Messe/Deutz,36,Defekt am Zug,25,50.940874,6.975001
+08000152,Hannover Hbf,36,Defekt am Zug,24,52.376761,9.741021
+08000191,Karlsruhe Hbf,36,Defekt am Zug,24,48.993515,8.402181
+08000207,Köln Hbf,38,Defekt an der Strecke,24,50.94303,6.958729
+08000262,München Ost,36,Defekt am Zug,24,48.12744,11.604971
+08010404,Berlin-Spandau,38,Defekt an der Strecke,23,52.5346481,13.1968975
+08000038,Bietigheim-Bissingen,31,Bauarbeiten,23,48.947933,9.137557
+08000266,Wuppertal Hbf,64,Weichenstoerung,22,51.254363,7.149543
+08098147,Hamburg-Harburg,36,Defekt am Zug,21,53.455908,9.991701
+08003368,Köln Messe/Deutz,64,Weichenstoerung,21,50.940874,6.975001
+08004158,München-Pasing,31,Bauarbeiten,21,48.149852,11.461872
+08000266,Wuppertal Hbf,34,Signalstoerung,21,51.254363,7.149543
+08000080,Dortmund Hbf,40,Stellwerksstoerung/-ausfall,20,51.517896,7.45929
+08000085,Düsseldorf Hbf,36,Defekt am Zug,20,51.219962,6.794319
+08000107,Freiburg (Breisgau) Hbf,31,Bauarbeiten,20,47.997697,7.84117
+08000150,Hanau Hbf,31,Bauarbeiten,20,50.120953,8.929
+08000262,München Ost,31,Bauarbeiten,20,48.12744,11.604971
+08000262,München Ost,38,Defekt an der Strecke,20,48.12744,11.604971
+08000085,Düsseldorf Hbf,40,Stellwerksstoerung/-ausfall,19,51.219962,6.794319
+08000206,Koblenz Hbf,31,Bauarbeiten,19,50.350929,7.588345
+08000096,Stuttgart Hbf,36,Defekt am Zug,19,48.784084,9.181635
+08000266,Wuppertal Hbf,36,Defekt am Zug,19,51.254363,7.149543
+08000068,Darmstadt Hbf,38,Defekt an der Strecke,18,49.872503,8.629636
+08000085,Düsseldorf Hbf,34,Signalstoerung,18,51.219962,6.794319
+08000105,Frankfurt (Main) Hbf,38,Defekt an der Strecke,18,50.107145,8.663789
+08000244,Mannheim Hbf,36,Defekt am Zug,18,49.479354,8.468921
+08000253,Mönchengladbach Hbf,38,Defekt an der Strecke,18,51.196583,6.446111
+08004158,München-Pasing,40,Stellwerksstoerung/-ausfall,18,48.149852,11.461872
+08000284,Nürnberg Hbf,36,Defekt am Zug,18,49.445616,11.082989
+08012666,Potsdam Hbf,38,Defekt an der Strecke,18,52.391509,13.0667031
+08098160,Berlin Hauptbahnhof,40,Stellwerksstoerung/-ausfall,17,52.525592,13.369545
+08000105,Frankfurt (Main) Hbf,49,Kurzfristiger Personalausfall,17,50.107145,8.663789
+08098147,Hamburg-Harburg,31,Bauarbeiten,17,53.455908,9.991701
+08000152,Hannover Hbf,31,Bauarbeiten,17,52.376761,9.741021
+08000207,Köln Hbf,40,Stellwerksstoerung/-ausfall,17,50.94303,6.958729
+08003368,Köln Messe/Deutz,40,Stellwerksstoerung/-ausfall,17,50.940874,6.975001
+08000244,Mannheim Hbf,49,Kurzfristiger Personalausfall,17,49.479354,8.468921
+08000261,München Hbf,31,Bauarbeiten,17,48.140232,11.558335
+08011102,Berlin Gesundbrunnen,36,Defekt am Zug,16,52.548963,13.388513
+08010255,Berlin Ostbahnhof,31,Bauarbeiten,16,52.5104881,13.4346807
+08010089,Dresden-Neustadt,36,Defekt am Zug,16,51.065899,13.740701
+08000237,Lübeck Hbf,49,Kurzfristiger Personalausfall,16,53.867547,10.669821
+08000253,Mönchengladbach Hbf,31,Bauarbeiten,16,51.196583,6.446111
+08000087,Solingen Hbf,64,Weichenstoerung,16,51.160766,7.004187
+08000013,Augsburg Hbf,31,Bauarbeiten,15,48.365441,10.88557
+08000080,Dortmund Hbf,31,Bauarbeiten,15,51.517896,7.45929
+08000085,Düsseldorf Hbf,38,Defekt an der Strecke,15,51.219962,6.794319
+08000105,Frankfurt (Main) Hbf,40,Stellwerksstoerung/-ausfall,15,50.107145,8.663789
+08000124,Gießen,34,Signalstoerung,15,50.579059,8.661462
+08010205,Leipzig Hbf,36,Defekt am Zug,15,51.3454712,12.3820639
+08000309,Regensburg Hbf,36,Defekt am Zug,15,49.011672,12.099617
+08000105,Frankfurt (Main) Hbf,31,Bauarbeiten,14,50.107145,8.663789
+08000156,Heidelberg Hbf,36,Defekt am Zug,14,49.403567,8.675442
+08000253,Mönchengladbach Hbf,34,Signalstoerung,14,51.196583,6.446111
+08000096,Stuttgart Hbf,38,Defekt an der Strecke,14,48.784084,9.181635
+08000085,Düsseldorf Hbf,31,Bauarbeiten,13,51.219962,6.794319
+08000098,Essen Hbf,31,Bauarbeiten,13,51.451355,7.014793
+08011201,Flughafen BER,40,Stellwerksstoerung/-ausfall,13,52.3648038,13.5119498
+08000142,Hagen Hbf,31,Bauarbeiten,13,51.362747,7.460249
+08000142,Hagen Hbf,36,Defekt am Zug,13,51.362747,7.460249
+08010224,Magdeburg Hbf,31,Bauarbeiten,13,52.130349,11.626891
+08000253,Mönchengladbach Hbf,36,Defekt am Zug,13,51.196583,6.446111
+08000262,München Ost,40,Stellwerksstoerung/-ausfall,13,48.12744,11.604971
+08000271,Neumünster,31,Bauarbeiten,13,54.075752,9.979816
+08000096,Stuttgart Hbf,50,Kurzfristige Erkrankung von Personal,13,48.784084,9.181635
+08098160,Berlin Hauptbahnhof,31,Bauarbeiten,12,52.525592,13.369545
+08098160,Berlin Hauptbahnhof,36,Defekt am Zug,12,52.525592,13.369545
+08000098,Essen Hbf,49,Kurzfristiger Personalausfall,12,51.451355,7.014793
+08002041,Frankfurt (Main) Süd,38,Defekt an der Strecke,12,50.099365,8.686457
+08002549,Hamburg Hbf,64,Weichenstoerung,12,53.552736,10.006909
+08002553,Hamburg-Altona,36,Defekt am Zug,12,53.552695,9.935175
+08000152,Hannover Hbf,34,Signalstoerung,12,52.376761,9.741021
+08000156,Heidelberg Hbf,49,Kurzfristiger Personalausfall,12,49.403567,8.675442
+08000240,Mainz Hbf,34,Signalstoerung,12,50.001117,8.25872
+08098263,München Hbf,36,Defekt am Zug,12,48.140232,11.558335
+08000261,München Hbf,64,Weichenstoerung,12,48.140232,11.558335
+08000263,Münster (Westf) Hbf,36,Defekt am Zug,12,51.956566,7.635715
+08000096,Stuttgart Hbf,64,Weichenstoerung,12,48.784084,9.181635
+08000096,Stuttgart Hbf,49,Kurzfristiger Personalausfall,12,48.784084,9.181635
+08000250,Wiesbaden Hbf,36,Defekt am Zug,12,50.070791,8.243731
+08011113,Berlin Südkreuz,36,Defekt am Zug,11,52.475047,13.365319
+08010085,Dresden Hbf,36,Defekt am Zug,11,51.040563,13.732035
+08000086,Duisburg Hbf,31,Bauarbeiten,11,51.429785,6.775903
+08000098,Essen Hbf,64,Weichenstoerung,11,51.451355,7.014793
+08002549,Hamburg Hbf,31,Bauarbeiten,11,53.552736,10.006909
+08002549,Hamburg Hbf,34,Signalstoerung,11,53.552736,10.006909
+08000240,Mainz Hbf,31,Bauarbeiten,11,50.001117,8.25872
+08000261,München Hbf,37,Defekt am Wagen,11,48.140232,11.558335
+08004158,München-Pasing,38,Defekt an der Strecke,11,48.149852,11.461872
+08004158,München-Pasing,36,Defekt am Zug,11,48.149852,11.461872
+08000263,Münster (Westf) Hbf,64,Weichenstoerung,11,51.956566,7.635715
+08000284,Nürnberg Hbf,38,Defekt an der Strecke,11,49.445616,11.082989
+08000320,Rosenheim,31,Bauarbeiten,11,47.850018,12.119202
+08000073,Singen (Hohentwiel),36,Defekt am Zug,11,47.758438,8.840383
+08000168,Uelzen,36,Defekt am Zug,11,52.969781,10.553053
+08010366,Weimar,38,Defekt an der Strecke,11,50.991487,11.326458
+08000001,Aachen Hbf,36,Defekt am Zug,10,50.7678,6.091499
+08011113,Berlin Südkreuz,31,Bauarbeiten,10,52.475047,13.365319
+08000038,Bietigheim-Bissingen,36,Defekt am Zug,10,48.947933,9.137557
+08000038,Bietigheim-Bissingen,34,Signalstoerung,10,48.947933,9.137557
+08000068,Darmstadt Hbf,36,Defekt am Zug,10,49.872503,8.629636
+08000080,Dortmund Hbf,36,Defekt am Zug,10,51.517896,7.45929
+08011201,Flughafen BER,31,Bauarbeiten,10,52.3648038,13.5119498
+08000107,Freiburg (Breisgau) Hbf,36,Defekt am Zug,10,47.997697,7.84117
+08000149,Hamm (Westf) Hbf,38,Defekt an der Strecke,10,51.678078,7.807821
+08000206,Koblenz Hbf,34,Signalstoerung,10,50.350929,7.588345
+08000240,Mainz Hbf,38,Defekt an der Strecke,10,50.001117,8.25872
+08000284,Nürnberg Hbf,31,Bauarbeiten,10,49.445616,11.082989
+08000286,Oberhausen Hbf,34,Signalstoerung,10,51.474878,6.851588
+08012666,Potsdam Hbf,31,Bauarbeiten,10,52.391509,13.0667031
+08000309,Regensburg Hbf,31,Bauarbeiten,10,49.011672,12.099617
+08000141,Tübingen Hbf,49,Kurzfristiger Personalausfall,10,48.515811,9.055407
+08011102,Berlin Gesundbrunnen,38,Defekt an der Strecke,9,52.548963,13.388513
+08000038,Bietigheim-Bissingen,49,Kurzfristiger Personalausfall,9,48.947933,9.137557
+08002041,Frankfurt (Main) Süd,34,Signalstoerung,9,50.099365,8.686457
+08000118,Gelsenkirchen Hbf,31,Bauarbeiten,9,51.504903,7.102455
+08000124,Gießen,36,Defekt am Zug,9,50.579059,8.661462
+08000128,Göttingen,38,Defekt an der Strecke,9,51.536815,9.926072
+08002548,Hamburg Dammtor,31,Bauarbeiten,9,53.560751,9.989566
+08000150,Hanau Hbf,38,Defekt an der Strecke,9,50.120953,8.929
+08000152,Hannover Hbf,64,Weichenstoerung,9,52.376761,9.741021
+08000162,Herford,49,Kurzfristiger Personalausfall,9,52.119609,8.663643
+08000183,Ingolstadt Hbf,36,Defekt am Zug,9,48.744541,11.437337
+08000244,Mannheim Hbf,31,Bauarbeiten,9,49.479354,8.468921
+08098262,München Hbf,31,Bauarbeiten,9,48.140232,11.558335
+08000271,Neumünster,38,Defekt an der Strecke,9,54.075752,9.979816
+08000284,Nürnberg Hbf,37,Defekt am Wagen,9,49.445616,11.082989
+08000286,Oberhausen Hbf,36,Defekt am Zug,9,51.474878,6.851588
+08000297,Paderborn Hbf,64,Weichenstoerung,9,51.712979,8.740505
+08000316,Rheine,36,Defekt am Zug,9,52.276299,7.434255
+08000320,Rosenheim,36,Defekt am Zug,9,47.850018,12.119202
+08000323,Saarbrücken Hbf,31,Bauarbeiten,9,49.241065,6.991021
+08000025,Bamberg,36,Defekt am Zug,8,49.900759,10.899489
+08000025,Bamberg,31,Bauarbeiten,8,49.900759,10.899489
+08010255,Berlin Ostbahnhof,36,Defekt am Zug,8,52.5104881,13.4346807
+08011113,Berlin Südkreuz,38,Defekt an der Strecke,8,52.475047,13.365319
+08000036,Bielefeld Hbf,64,Weichenstoerung,8,52.029261,8.532722
+08010089,Dresden-Neustadt,38,Defekt an der Strecke,8,51.065899,13.740701
+08000086,Duisburg Hbf,36,Defekt am Zug,8,51.429785,6.775903
+08000098,Essen Hbf,38,Defekt an der Strecke,8,51.451355,7.014793
+08000098,Essen Hbf,34,Signalstoerung,8,51.451355,7.014793
+08010159,Halle (Saale) Hbf,31,Bauarbeiten,8,51.477509,11.987085
+08002548,Hamburg Dammtor,36,Defekt am Zug,8,53.560751,9.989566
+08098549,Hamburg Hbf,64,Weichenstoerung,8,53.552736,10.006909
+08098553,Hamburg-Altona,38,Defekt an der Strecke,8,53.552695,9.935175
+08000149,Hamm (Westf) Hbf,64,Weichenstoerung,8,51.678078,7.807821
+08000150,Hanau Hbf,36,Defekt am Zug,8,50.120953,8.929
+08000162,Herford,34,Signalstoerung,8,52.119609,8.663643
+08000189,Kaiserslautern Hbf,36,Defekt am Zug,8,49.436137,7.768716
+08000191,Karlsruhe Hbf,49,Kurzfristiger Personalausfall,8,48.993515,8.402181
+08000191,Karlsruhe Hbf,38,Defekt an der Strecke,8,48.993515,8.402181
+08000237,Lübeck Hbf,36,Defekt am Zug,8,53.867547,10.669821
+08000238,Lüneburg,36,Defekt am Zug,8,53.249656,10.41989
+08010224,Magdeburg Hbf,36,Defekt am Zug,8,52.130349,11.626891
+08000240,Mainz Hbf,36,Defekt am Zug,8,50.001117,8.25872
+08000262,München Ost,50,Kurzfristige Erkrankung von Personal,8,48.12744,11.604971
+08000291,Oldenburg (Oldb) Hbf,38,Defekt an der Strecke,8,53.144323,8.222713
+08000297,Paderborn Hbf,34,Signalstoerung,8,51.712979,8.740505
+08000316,Rheine,31,Bauarbeiten,8,52.276299,7.434255
+08000170,Ulm Hbf,36,Defekt am Zug,8,48.399437,9.982227
+08000170,Ulm Hbf,31,Bauarbeiten,8,48.399437,9.982227
+08000001,Aachen Hbf,34,Signalstoerung,7,50.7678,6.091499
+08098160,Berlin Hauptbahnhof,49,Kurzfristiger Personalausfall,7,52.525592,13.369545
+08000036,Bielefeld Hbf,38,Defekt an der Strecke,7,52.029261,8.532722
+08000050,Bremen Hbf,36,Defekt am Zug,7,53.083481,8.813834
+08000080,Dortmund Hbf,38,Defekt an der Strecke,7,51.517896,7.45929
+08000080,Dortmund Hbf,64,Weichenstoerung,7,51.517896,7.45929
+08000118,Gelsenkirchen Hbf,64,Weichenstoerung,7,51.504903,7.102455
+08002549,Hamburg Hbf,38,Defekt an der Strecke,7,53.552736,10.006909
+08000147,Hamburg-Harburg,36,Defekt am Zug,7,53.455908,9.991701
+08000152,Hannover Hbf,49,Kurzfristiger Personalausfall,7,52.376761,9.741021
+08000169,Hildesheim Hbf,34,Signalstoerung,7,52.160626,9.953497
+08000191,Karlsruhe Hbf,40,Stellwerksstoerung/-ausfall,7,48.993515,8.402181
+08003200,Kassel-Wilhelmshöhe,34,Signalstoerung,7,51.313114,9.446898
+08000206,Koblenz Hbf,64,Weichenstoerung,7,50.350929,7.588345
+08000206,Koblenz Hbf,38,Defekt an der Strecke,7,50.350929,7.588345
+08000217,Landshut (Bay) Hbf,34,Signalstoerung,7,48.547492,12.13593
+08000240,Mainz Hbf,40,Stellwerksstoerung/-ausfall,7,50.001117,8.25872
+08098263,München Hbf,40,Stellwerksstoerung/-ausfall,7,48.140232,11.558335
+08000274,Neuss Hbf,34,Signalstoerung,7,51.204351,6.684527
+08000320,Rosenheim,34,Signalstoerung,7,47.850018,12.119202
+08000001,Aachen Hbf,38,Defekt an der Strecke,6,50.7678,6.091499
+08000013,Augsburg Hbf,50,Kurzfristige Erkrankung von Personal,6,48.365441,10.88557
+08000023,Bad Oldesloe,36,Defekt am Zug,6,53.8053902,10.3825414
+08000025,Bamberg,34,Signalstoerung,6,49.900759,10.899489
+08010404,Berlin-Spandau,31,Bauarbeiten,6,52.5346481,13.1968975
+08010404,Berlin-Spandau,64,Weichenstoerung,6,52.5346481,13.1968975
+08000036,Bielefeld Hbf,36,Defekt am Zug,6,52.029261,8.532722
+08000041,Bochum Hbf,38,Defekt an der Strecke,6,51.478609,7.223275
+08000086,Duisburg Hbf,38,Defekt an der Strecke,6,51.429785,6.775903
+08000085,Düsseldorf Hbf,64,Weichenstoerung,6,51.219962,6.794319
+08010101,Erfurt Hbf,38,Defekt an der Strecke,6,50.972551,11.038499
+08000098,Essen Hbf,40,Stellwerksstoerung/-ausfall,6,51.451355,7.014793
+08098105,Frankfurt (Main) Hbf,36,Defekt am Zug,6,50.107145,8.663789
+08098105,Frankfurt (Main) Hbf,34,Signalstoerung,6,50.107145,8.663789
+08000105,Frankfurt (Main) Hbf,50,Kurzfristige Erkrankung von Personal,6,50.107145,8.663789
+08002041,Frankfurt (Main) Süd,36,Defekt am Zug,6,50.099365,8.686457
+08000118,Gelsenkirchen Hbf,38,Defekt an der Strecke,6,51.504903,7.102455
+08000128,Göttingen,36,Defekt am Zug,6,51.536815,9.926072
+08000156,Heidelberg Hbf,31,Bauarbeiten,6,49.403567,8.675442
+08000191,Karlsruhe Hbf,31,Bauarbeiten,6,48.993515,8.402181
+08000191,Karlsruhe Hbf,50,Kurzfristige Erkrankung von Personal,6,48.993515,8.402181
+08003200,Kassel-Wilhelmshöhe,31,Bauarbeiten,6,51.313114,9.446898
+08000199,Kiel Hbf,31,Bauarbeiten,6,54.314985,10.131976
+08000199,Kiel Hbf,49,Kurzfristiger Personalausfall,6,54.314985,10.131976
+08000217,Landshut (Bay) Hbf,38,Defekt an der Strecke,6,48.547492,12.13593
+08010205,Leipzig Hbf,31,Bauarbeiten,6,51.3454712,12.3820639
+08000244,Mannheim Hbf,50,Kurzfristige Erkrankung von Personal,6,49.479354,8.468921
+08000244,Mannheim Hbf,38,Defekt an der Strecke,6,49.479354,8.468921
+08098262,München Hbf,40,Stellwerksstoerung/-ausfall,6,48.140232,11.558335
+08000271,Neumünster,34,Signalstoerung,6,54.075752,9.979816
+08000274,Neuss Hbf,31,Bauarbeiten,6,51.204351,6.684527
+08000291,Oldenburg (Oldb) Hbf,36,Defekt am Zug,6,53.144323,8.222713
+08010304,Rostock Hbf,36,Defekt am Zug,6,54.078246,12.131079
+08000134,Trier Hbf,31,Bauarbeiten,6,49.756846,6.652453
+08000170,Ulm Hbf,38,Defekt an der Strecke,6,48.399437,9.982227
+08000001,Aachen Hbf,31,Bauarbeiten,5,50.7678,6.091499
+08010405,Berlin-Wannsee,36,Defekt am Zug,5,52.4209723,13.1795275
+08000038,Bietigheim-Bissingen,64,Weichenstoerung,5,48.947933,9.137557
+08000105,Frankfurt (Main) Hbf,34,Signalstoerung,5,50.107145,8.663789
+08000105,Frankfurt (Main) Hbf,37,Defekt am Wagen,5,50.107145,8.663789
+08000105,Frankfurt (Main) Hbf,64,Weichenstoerung,5,50.107145,8.663789
+08000114,Fürth (Bay) Hbf,36,Defekt am Zug,5,49.469707,10.989988
+08000124,Gießen,38,Defekt an der Strecke,5,50.579059,8.661462
+08000142,Hagen Hbf,38,Defekt an der Strecke,5,51.362747,7.460249
+08000142,Hagen Hbf,34,Signalstoerung,5,51.362747,7.460249
+08098147,Hamburg-Harburg,38,Defekt an der Strecke,5,53.455908,9.991701
+08000152,Hannover Hbf,38,Defekt an der Strecke,5,52.376761,9.741021
+08000152,Hannover Hbf,40,Stellwerksstoerung/-ausfall,5,52.376761,9.741021
+08000156,Heidelberg Hbf,64,Weichenstoerung,5,49.403567,8.675442
+08000162,Herford,36,Defekt am Zug,5,52.119609,8.663643
+08000162,Herford,31,Bauarbeiten,5,52.119609,8.663643
+08000169,Hildesheim Hbf,49,Kurzfristiger Personalausfall,5,52.160626,9.953497
+08000183,Ingolstadt Hbf,64,Weichenstoerung,5,48.744541,11.437337
+08000189,Kaiserslautern Hbf,31,Bauarbeiten,5,49.436137,7.768716
+08000191,Karlsruhe Hbf,34,Signalstoerung,5,48.993515,8.402181
+08003200,Kassel-Wilhelmshöhe,38,Defekt an der Strecke,5,51.313114,9.446898
+08000206,Koblenz Hbf,36,Defekt am Zug,5,50.350929,7.588345
+08000217,Landshut (Bay) Hbf,31,Bauarbeiten,5,48.547492,12.13593
+08098205,Leipzig Hbf,31,Bauarbeiten,5,51.3454712,12.3820639
+08000253,Mönchengladbach Hbf,64,Weichenstoerung,5,51.196583,6.446111
+08000286,Oberhausen Hbf,64,Weichenstoerung,5,51.474878,6.851588
+08000286,Oberhausen Hbf,49,Kurzfristiger Personalausfall,5,51.474878,6.851588
+08000290,Offenburg,36,Defekt am Zug,5,48.476475,7.946723
+08000290,Offenburg,31,Bauarbeiten,5,48.476475,7.946723
+08000294,Osnabrück Hbf,36,Defekt am Zug,5,52.272851,8.061781
+08000297,Paderborn Hbf,36,Defekt am Zug,5,51.712979,8.740505
+08000316,Rheine,34,Signalstoerung,5,52.276299,7.434255
+08000316,Rheine,49,Kurzfristiger Personalausfall,5,52.276299,7.434255
+08000320,Rosenheim,64,Weichenstoerung,5,47.850018,12.119202
+08000323,Saarbrücken Hbf,50,Kurzfristige Erkrankung von Personal,5,49.241065,6.991021
+08000096,Stuttgart Hbf,34,Signalstoerung,5,48.784084,9.181635
+08000096,Stuttgart Hbf,37,Defekt am Wagen,5,48.784084,9.181635
+08098096,Stuttgart Hbf,34,Signalstoerung,5,48.784084,9.181635
+08000250,Wiesbaden Hbf,40,Stellwerksstoerung/-ausfall,5,50.070791,8.243731
+08000250,Wiesbaden Hbf,34,Signalstoerung,5,50.070791,8.243731
+08000266,Wuppertal Hbf,49,Kurzfristiger Personalausfall,5,51.254363,7.149543
+08000266,Wuppertal Hbf,38,Defekt an der Strecke,5,51.254363,7.149543
+08000010,Aschaffenburg Hbf,36,Defekt am Zug,4,49.980557,9.143697
+08011102,Berlin Gesundbrunnen,31,Bauarbeiten,4,52.548963,13.388513
+08011162,Berlin Ostkreuz,36,Defekt am Zug,4,52.503037,13.469105
+08010406,Berlin Zoologischer Garten,31,Bauarbeiten,4,52.507277,13.331992
+08010036,Berlin-Lichtenberg,36,Defekt am Zug,4,52.5101355,13.4966934
+08010036,Berlin-Lichtenberg,40,Stellwerksstoerung/-ausfall,4,52.5101355,13.4966934
+08010404,Berlin-Spandau,36,Defekt am Zug,4,52.5346481,13.1968975
+08010405,Berlin-Wannsee,31,Bauarbeiten,4,52.4209723,13.1795275
+08000036,Bielefeld Hbf,37,Defekt am Wagen,4,52.029261,8.532722
+08000036,Bielefeld Hbf,49,Kurzfristiger Personalausfall,4,52.029261,8.532722
+08000038,Bietigheim-Bissingen,38,Defekt an der Strecke,4,48.947933,9.137557
+08000041,Bochum Hbf,64,Weichenstoerung,4,51.478609,7.223275
+08000044,Bonn Hbf,34,Signalstoerung,4,50.732008,7.097136
+08000050,Bremen Hbf,38,Defekt an der Strecke,4,53.083481,8.813834
+08000050,Bremen Hbf,34,Signalstoerung,4,53.083481,8.813834
+08000068,Darmstadt Hbf,64,Weichenstoerung,4,49.872503,8.629636
+08000068,Darmstadt Hbf,31,Bauarbeiten,4,49.872503,8.629636
+08000080,Dortmund Hbf,34,Signalstoerung,4,51.517896,7.45929
+08000080,Dortmund Hbf,49,Kurzfristiger Personalausfall,4,51.517896,7.45929
+08011201,Flughafen BER,64,Weichenstoerung,4,52.3648038,13.5119498
+08098105,Frankfurt (Main) Hbf,64,Weichenstoerung,4,50.107145,8.663789
+08000115,Fulda,38,Defekt an der Strecke,4,50.554723,9.683977
+08000114,Fürth (Bay) Hbf,38,Defekt an der Strecke,4,49.469707,10.989988
+08000142,Hagen Hbf,49,Kurzfristiger Personalausfall,4,51.362747,7.460249
+08000142,Hagen Hbf,64,Weichenstoerung,4,51.362747,7.460249
+08002548,Hamburg Dammtor,38,Defekt an der Strecke,4,53.560751,9.989566
+08002553,Hamburg-Altona,31,Bauarbeiten,4,53.552695,9.935175
+08002553,Hamburg-Altona,49,Kurzfristiger Personalausfall,4,53.552695,9.935175
+08002553,Hamburg-Altona,37,Defekt am Wagen,4,53.552695,9.935175
+08002553,Hamburg-Altona,38,Defekt an der Strecke,4,53.552695,9.935175
+08000147,Hamburg-Harburg,34,Signalstoerung,4,53.455908,9.991701
+08000147,Hamburg-Harburg,38,Defekt an der Strecke,4,53.455908,9.991701
+08000149,Hamm (Westf) Hbf,34,Signalstoerung,4,51.678078,7.807821
+08000149,Hamm (Westf) Hbf,36,Defekt am Zug,4,51.678078,7.807821
+08000150,Hanau Hbf,64,Weichenstoerung,4,50.120953,8.929
+08000183,Ingolstadt Hbf,37,Defekt am Wagen,4,48.744541,11.437337
+08003200,Kassel-Wilhelmshöhe,49,Kurzfristiger Personalausfall,4,51.313114,9.446898
+08000199,Kiel Hbf,36,Defekt am Zug,4,54.314985,10.131976
+08000207,Köln Hbf,49,Kurzfristiger Personalausfall,4,50.94303,6.958729
+08000236,Ludwigshafen (Rhein) Hbf,34,Signalstoerung,4,49.477987,8.433402
+08000237,Lübeck Hbf,38,Defekt an der Strecke,4,53.867547,10.669821
+08000240,Mainz Hbf,64,Weichenstoerung,4,50.001117,8.25872
+08000253,Mönchengladbach Hbf,49,Kurzfristiger Personalausfall,4,51.196583,6.446111
+08000261,München Hbf,49,Kurzfristiger Personalausfall,4,48.140232,11.558335
+08098262,München Hbf,38,Defekt an der Strecke,4,48.140232,11.558335
+08098261,München Hbf,64,Weichenstoerung,4,48.140232,11.558335
+08098263,München Hbf,31,Bauarbeiten,4,48.140232,11.558335
+08098261,München Hbf,34,Signalstoerung,4,48.140232,11.558335
+08004158,München-Pasing,50,Kurzfristige Erkrankung von Personal,4,48.149852,11.461872
+08000263,Münster (Westf) Hbf,31,Bauarbeiten,4,51.956566,7.635715
+08000263,Münster (Westf) Hbf,34,Signalstoerung,4,51.956566,7.635715
+08000274,Neuss Hbf,38,Defekt an der Strecke,4,51.204351,6.684527
+08000275,Neustadt (Weinstr) Hbf,36,Defekt am Zug,4,49.349553,8.140757
+08000284,Nürnberg Hbf,34,Signalstoerung,4,49.445616,11.082989
+08000294,Osnabrück Hbf,64,Weichenstoerung,4,52.272851,8.061781
+08000299,Pforzheim Hbf,49,Kurzfristiger Personalausfall,4,48.894152,8.703099
+08000302,Plochingen,34,Signalstoerung,4,48.71308,9.41081
+08000316,Rheine,38,Defekt an der Strecke,4,52.276299,7.434255
+08000323,Saarbrücken Hbf,36,Defekt am Zug,4,49.241065,6.991021
+08000087,Solingen Hbf,36,Defekt am Zug,4,51.160766,7.004187
+08000134,Trier Hbf,36,Defekt am Zug,4,49.756846,6.652453
+08000141,Tübingen Hbf,31,Bauarbeiten,4,48.515811,9.055407
+08000250,Wiesbaden Hbf,64,Weichenstoerung,4,50.070791,8.243731
+08006552,Wolfsburg Hbf,36,Defekt am Zug,4,52.429498,10.787784
+08000260,Würzburg Hbf,40,Stellwerksstoerung/-ausfall,4,49.801796,9.93578
+08000001,Aachen Hbf,49,Kurzfristiger Personalausfall,3,50.7678,6.091499
+08000013,Augsburg Hbf,34,Signalstoerung,3,48.365441,10.88557
+08000023,Bad Oldesloe,34,Signalstoerung,3,53.8053902,10.3825414
+08000025,Bamberg,38,Defekt an der Strecke,3,49.900759,10.899489
+08011306,Berlin Friedrichstraße,31,Bauarbeiten,3,52.520373,13.3872056
+08011102,Berlin Gesundbrunnen,49,Kurzfristiger Personalausfall,3,52.548963,13.388513
+08098160,Berlin Hauptbahnhof,64,Weichenstoerung,3,52.525592,13.369545
+08011162,Berlin Ostkreuz,40,Stellwerksstoerung/-ausfall,3,52.503037,13.469105
+08011113,Berlin Südkreuz,64,Weichenstoerung,3,52.475047,13.365319
+08010036,Berlin-Lichtenberg,31,Bauarbeiten,3,52.5101355,13.4966934
+08000049,Braunschweig Hbf,38,Defekt an der Strecke,3,52.252218,10.540295
+08000055,Bruchsal,31,Bauarbeiten,3,49.124622,8.589649
+08010184,Chemnitz Hbf,36,Defekt am Zug,3,50.839696,12.930877
+08010073,Cottbus Hbf,36,Defekt am Zug,3,51.750957,14.324162
+08010085,Dresden Hbf,37,Defekt am Wagen,3,51.040563,13.732035
+08010089,Dresden-Neustadt,31,Bauarbeiten,3,51.065899,13.740701
+08000086,Duisburg Hbf,40,Stellwerksstoerung/-ausfall,3,51.429785,6.775903
+08000086,Duisburg Hbf,64,Weichenstoerung,3,51.429785,6.775903
+08000086,Duisburg Hbf,34,Signalstoerung,3,51.429785,6.775903
+08000085,Düsseldorf Hbf,49,Kurzfristiger Personalausfall,3,51.219962,6.794319
+08010101,Erfurt Hbf,36,Defekt am Zug,3,50.972551,11.038499
+08002041,Frankfurt (Main) Süd,50,Kurzfristige Erkrankung von Personal,3,50.099365,8.686457
+08000115,Fulda,36,Defekt am Zug,3,50.554723,9.683977
+08000115,Fulda,34,Signalstoerung,3,50.554723,9.683977
+08000114,Fürth (Bay) Hbf,34,Signalstoerung,3,49.469707,10.989988
+08000142,Hagen Hbf,40,Stellwerksstoerung/-ausfall,3,51.362747,7.460249
+08010159,Halle (Saale) Hbf,38,Defekt an der Strecke,3,51.477509,11.987085
+08000149,Hamm (Westf) Hbf,49,Kurzfristiger Personalausfall,3,51.678078,7.807821
+08000150,Hanau Hbf,34,Signalstoerung,3,50.120953,8.929
+08000156,Heidelberg Hbf,34,Signalstoerung,3,49.403567,8.675442
+08000162,Herford,38,Defekt an der Strecke,3,52.119609,8.663643
+08000169,Hildesheim Hbf,38,Defekt an der Strecke,3,52.160626,9.953497
+08000169,Hildesheim Hbf,36,Defekt am Zug,3,52.160626,9.953497
+08000169,Hildesheim Hbf,31,Bauarbeiten,3,52.160626,9.953497
+08000169,Hildesheim Hbf,40,Stellwerksstoerung/-ausfall,3,52.160626,9.953497
+08000183,Ingolstadt Hbf,34,Signalstoerung,3,48.744541,11.437337
+08000189,Kaiserslautern Hbf,49,Kurzfristiger Personalausfall,3,49.436137,7.768716
+08000193,Kassel Hbf,34,Signalstoerung,3,51.31826,9.489501
+08003200,Kassel-Wilhelmshöhe,36,Defekt am Zug,3,51.313114,9.446898
+08003200,Kassel-Wilhelmshöhe,64,Weichenstoerung,3,51.313114,9.446898
+08000199,Kiel Hbf,38,Defekt an der Strecke,3,54.314985,10.131976
+08000217,Landshut (Bay) Hbf,36,Defekt am Zug,3,48.547492,12.13593
+08000236,Ludwigshafen (Rhein) Hbf,36,Defekt am Zug,3,49.477987,8.433402
+08000237,Lübeck Hbf,64,Weichenstoerung,3,53.867547,10.669821
+08000237,Lübeck Hbf,34,Signalstoerung,3,53.867547,10.669821
+08000244,Mannheim Hbf,64,Weichenstoerung,3,49.479354,8.468921
+08098261,München Hbf,31,Bauarbeiten,3,48.140232,11.558335
+08098263,München Hbf,38,Defekt an der Strecke,3,48.140232,11.558335
+08098262,München Hbf,36,Defekt am Zug,3,48.140232,11.558335
+08000263,Münster (Westf) Hbf,38,Defekt an der Strecke,3,51.956566,7.635715
+08000286,Oberhausen Hbf,31,Bauarbeiten,3,51.474878,6.851588
+08000294,Osnabrück Hbf,49,Kurzfristiger Personalausfall,3,52.272851,8.061781
+08000294,Osnabrück Hbf,31,Bauarbeiten,3,52.272851,8.061781
+08000297,Paderborn Hbf,38,Defekt an der Strecke,3,51.712979,8.740505
+08000299,Pforzheim Hbf,37,Defekt am Wagen,3,48.894152,8.703099
+08000302,Plochingen,36,Defekt am Zug,3,48.71308,9.41081
+08000302,Plochingen,50,Kurzfristige Erkrankung von Personal,3,48.71308,9.41081
+08000302,Plochingen,38,Defekt an der Strecke,3,48.71308,9.41081
+08000316,Rheine,64,Weichenstoerung,3,52.276299,7.434255
+08000323,Saarbrücken Hbf,40,Stellwerksstoerung/-ausfall,3,49.241065,6.991021
+08098096,Stuttgart Hbf,40,Stellwerksstoerung/-ausfall,3,48.784084,9.181635
+08000141,Tübingen Hbf,36,Defekt am Zug,3,48.515811,9.055407
+08000168,Uelzen,31,Bauarbeiten,3,52.969781,10.553053
+08000168,Uelzen,49,Kurzfristiger Personalausfall,3,52.969781,10.553053
+08000170,Ulm Hbf,50,Kurzfristige Erkrankung von Personal,3,48.399437,9.982227
+08000170,Ulm Hbf,37,Defekt am Wagen,3,48.399437,9.982227
+08000250,Wiesbaden Hbf,49,Kurzfristiger Personalausfall,3,50.070791,8.243731
+08000257,Worms Hbf,34,Signalstoerung,3,49.63494,8.356448
+08000266,Wuppertal Hbf,31,Bauarbeiten,3,51.254363,7.149543
+08000260,Würzburg Hbf,36,Defekt am Zug,3,49.801796,9.93578
+08000260,Würzburg Hbf,38,Defekt an der Strecke,3,49.801796,9.93578
+08000010,Aschaffenburg Hbf,31,Bauarbeiten,2,49.980557,9.143697
+08000013,Augsburg Hbf,37,Defekt am Wagen,2,48.365441,10.88557
+08000013,Augsburg Hbf,38,Defekt an der Strecke,2,48.365441,10.88557
+08000013,Augsburg Hbf,36,Defekt am Zug,2,48.365441,10.88557
+08098160,Berlin Hauptbahnhof,37,Defekt am Wagen,2,52.525592,13.369545
+08098160,Berlin Hauptbahnhof,50,Kurzfristige Erkrankung von Personal,2,52.525592,13.369545
+08011160,Berlin Hauptbahnhof,31,Bauarbeiten,2,52.525592,13.369545
+08098160,Berlin Hauptbahnhof,38,Defekt an der Strecke,2,52.525592,13.369545
+08011162,Berlin Ostkreuz,34,Signalstoerung,2,52.503037,13.469105
+08010404,Berlin-Spandau,49,Kurzfristiger Personalausfall,2,52.5346481,13.1968975
+08000036,Bielefeld Hbf,34,Signalstoerung,2,52.029261,8.532722
+08000041,Bochum Hbf,34,Signalstoerung,2,51.478609,7.223275
+08000041,Bochum Hbf,40,Stellwerksstoerung/-ausfall,2,51.478609,7.223275
+08000044,Bonn Hbf,38,Defekt an der Strecke,2,50.732008,7.097136
+08000044,Bonn Hbf,36,Defekt am Zug,2,50.732008,7.097136
+08000049,Braunschweig Hbf,36,Defekt am Zug,2,52.252218,10.540295
+08000049,Braunschweig Hbf,40,Stellwerksstoerung/-ausfall,2,52.252218,10.540295
+08000050,Bremen Hbf,64,Weichenstoerung,2,53.083481,8.813834
+08000055,Bruchsal,49,Kurzfristiger Personalausfall,2,49.124622,8.589649
+08000055,Bruchsal,38,Defekt an der Strecke,2,49.124622,8.589649
+08010184,Chemnitz Hbf,49,Kurzfristiger Personalausfall,2,50.839696,12.930877
+08010073,Cottbus Hbf,38,Defekt an der Strecke,2,51.750957,14.324162
+08000068,Darmstadt Hbf,49,Kurzfristiger Personalausfall,2,49.872503,8.629636
+08010085,Dresden Hbf,40,Stellwerksstoerung/-ausfall,2,51.040563,13.732035
+08010089,Dresden-Neustadt,40,Stellwerksstoerung/-ausfall,2,51.065899,13.740701
+08011201,Flughafen BER,36,Defekt am Zug,2,52.3648038,13.5119498
+08098105,Frankfurt (Main) Hbf,49,Kurzfristiger Personalausfall,2,50.107145,8.663789
+08002041,Frankfurt (Main) Süd,49,Kurzfristiger Personalausfall,2,50.099365,8.686457
+08002041,Frankfurt (Main) Süd,64,Weichenstoerung,2,50.099365,8.686457
+08000114,Fürth (Bay) Hbf,31,Bauarbeiten,2,49.469707,10.989988
+08000118,Gelsenkirchen Hbf,34,Signalstoerung,2,51.504903,7.102455
+08000124,Gießen,50,Kurzfristige Erkrankung von Personal,2,50.579059,8.661462
+08000124,Gießen,64,Weichenstoerung,2,50.579059,8.661462
+08010159,Halle (Saale) Hbf,36,Defekt am Zug,2,51.477509,11.987085
+08002548,Hamburg Dammtor,64,Weichenstoerung,2,53.560751,9.989566
+08002548,Hamburg Dammtor,40,Stellwerksstoerung/-ausfall,2,53.560751,9.989566
+08002549,Hamburg Hbf,40,Stellwerksstoerung/-ausfall,2,53.552736,10.006909
+08098549,Hamburg Hbf,38,Defekt an der Strecke,2,53.552736,10.006909
+08002549,Hamburg Hbf,49,Kurzfristiger Personalausfall,2,53.552736,10.006909
+08098553,Hamburg-Altona,64,Weichenstoerung,2,53.552695,9.935175
+08000147,Hamburg-Harburg,31,Bauarbeiten,2,53.455908,9.991701
+08000150,Hanau Hbf,49,Kurzfristiger Personalausfall,2,50.120953,8.929
+08000150,Hanau Hbf,40,Stellwerksstoerung/-ausfall,2,50.120953,8.929
+08000156,Heidelberg Hbf,50,Kurzfristige Erkrankung von Personal,2,49.403567,8.675442
+08000162,Herford,40,Stellwerksstoerung/-ausfall,2,52.119609,8.663643
+08000183,Ingolstadt Hbf,49,Kurzfristiger Personalausfall,2,48.744541,11.437337
+08000183,Ingolstadt Hbf,31,Bauarbeiten,2,48.744541,11.437337
+08000183,Ingolstadt Hbf,38,Defekt an der Strecke,2,48.744541,11.437337
+08000189,Kaiserslautern Hbf,64,Weichenstoerung,2,49.436137,7.768716
+08000189,Kaiserslautern Hbf,34,Signalstoerung,2,49.436137,7.768716
+08000191,Karlsruhe Hbf,37,Defekt am Wagen,2,48.993515,8.402181
+08000191,Karlsruhe Hbf,64,Weichenstoerung,2,48.993515,8.402181
+08000193,Kassel Hbf,36,Defekt am Zug,2,51.31826,9.489501
+08000193,Kassel Hbf,64,Weichenstoerung,2,51.31826,9.489501
+08000206,Koblenz Hbf,37,Defekt am Wagen,2,50.350929,7.588345
+08000207,Köln Hbf,37,Defekt am Wagen,2,50.94303,6.958729
+08003368,Köln Messe/Deutz,49,Kurzfristiger Personalausfall,2,50.940874,6.975001
+08010205,Leipzig Hbf,38,Defekt an der Strecke,2,51.3454712,12.3820639
+08098205,Leipzig Hbf,36,Defekt am Zug,2,51.3454712,12.3820639
+08000236,Ludwigshafen (Rhein) Hbf,40,Stellwerksstoerung/-ausfall,2,49.477987,8.433402
+08000236,Ludwigshafen (Rhein) Hbf,64,Weichenstoerung,2,49.477987,8.433402
+08000238,Lüneburg,31,Bauarbeiten,2,53.249656,10.41989
+08000240,Mainz Hbf,49,Kurzfristiger Personalausfall,2,50.001117,8.25872
+08000244,Mannheim Hbf,40,Stellwerksstoerung/-ausfall,2,49.479354,8.468921
+08000244,Mannheim Hbf,34,Signalstoerung,2,49.479354,8.468921
+08000261,München Hbf,34,Signalstoerung,2,48.140232,11.558335
+08098261,München Hbf,37,Defekt am Wagen,2,48.140232,11.558335
+08000263,Münster (Westf) Hbf,37,Defekt am Wagen,2,51.956566,7.635715
+08000274,Neuss Hbf,36,Defekt am Zug,2,51.204351,6.684527
+08000275,Neustadt (Weinstr) Hbf,31,Bauarbeiten,2,49.349553,8.140757
+08000275,Neustadt (Weinstr) Hbf,37,Defekt am Wagen,2,49.349553,8.140757
+08000284,Nürnberg Hbf,50,Kurzfristige Erkrankung von Personal,2,49.445616,11.082989
+08000286,Oberhausen Hbf,38,Defekt an der Strecke,2,51.474878,6.851588
+08000290,Offenburg,34,Signalstoerung,2,48.476475,7.946723
+08000290,Offenburg,64,Weichenstoerung,2,48.476475,7.946723
+08000290,Offenburg,38,Defekt an der Strecke,2,48.476475,7.946723
+08000294,Osnabrück Hbf,38,Defekt an der Strecke,2,52.272851,8.061781
+08000297,Paderborn Hbf,31,Bauarbeiten,2,51.712979,8.740505
+08000299,Pforzheim Hbf,34,Signalstoerung,2,48.894152,8.703099
+08000299,Pforzheim Hbf,36,Defekt am Zug,2,48.894152,8.703099
+08000302,Plochingen,64,Weichenstoerung,2,48.71308,9.41081
+08000309,Regensburg Hbf,34,Signalstoerung,2,49.011672,12.099617
+08000309,Regensburg Hbf,38,Defekt an der Strecke,2,49.011672,12.099617
+08000323,Saarbrücken Hbf,34,Signalstoerung,2,49.241065,6.991021
+08000073,Singen (Hohentwiel),34,Signalstoerung,2,47.758438,8.840383
+08000073,Singen (Hohentwiel),31,Bauarbeiten,2,47.758438,8.840383
+08098096,Stuttgart Hbf,64,Weichenstoerung,2,48.784084,9.181635
+08000134,Trier Hbf,38,Defekt an der Strecke,2,49.756846,6.652453
+08000134,Trier Hbf,50,Kurzfristige Erkrankung von Personal,2,49.756846,6.652453
+08000168,Uelzen,64,Weichenstoerung,2,52.969781,10.553053
+08000170,Ulm Hbf,34,Signalstoerung,2,48.399437,9.982227
+08000250,Wiesbaden Hbf,38,Defekt an der Strecke,2,50.070791,8.243731
+08000257,Worms Hbf,36,Defekt am Zug,2,49.63494,8.356448
+08000266,Wuppertal Hbf,40,Stellwerksstoerung/-ausfall,2,51.254363,7.149543
+08000001,Aachen Hbf,40,Stellwerksstoerung/-ausfall,1,50.7678,6.091499
+08000001,Aachen Hbf,50,Kurzfristige Erkrankung von Personal,1,50.7678,6.091499
+08000001,Aachen Hbf,64,Weichenstoerung,1,50.7678,6.091499
+08000010,Aschaffenburg Hbf,34,Signalstoerung,1,49.980557,9.143697
+08000010,Aschaffenburg Hbf,50,Kurzfristige Erkrankung von Personal,1,49.980557,9.143697
+08000010,Aschaffenburg Hbf,64,Weichenstoerung,1,49.980557,9.143697
+08000023,Bad Oldesloe,64,Weichenstoerung,1,53.8053902,10.3825414
+08000023,Bad Oldesloe,31,Bauarbeiten,1,53.8053902,10.3825414
+08000023,Bad Oldesloe,49,Kurzfristiger Personalausfall,1,53.8053902,10.3825414
+08000025,Bamberg,50,Kurzfristige Erkrankung von Personal,1,49.900759,10.899489
+08011306,Berlin Friedrichstraße,36,Defekt am Zug,1,52.520373,13.3872056
+08011102,Berlin Gesundbrunnen,64,Weichenstoerung,1,52.548963,13.388513
+08011102,Berlin Gesundbrunnen,50,Kurzfristige Erkrankung von Personal,1,52.548963,13.388513
+08011162,Berlin Ostkreuz,64,Weichenstoerung,1,52.503037,13.469105
+08011162,Berlin Ostkreuz,49,Kurzfristiger Personalausfall,1,52.503037,13.469105
+08011113,Berlin Südkreuz,49,Kurzfristiger Personalausfall,1,52.475047,13.365319
+08010036,Berlin-Lichtenberg,38,Defekt an der Strecke,1,52.5101355,13.4966934
+08010036,Berlin-Lichtenberg,64,Weichenstoerung,1,52.5101355,13.4966934
+08010404,Berlin-Spandau,50,Kurzfristige Erkrankung von Personal,1,52.5346481,13.1968975
+08010405,Berlin-Wannsee,49,Kurzfristiger Personalausfall,1,52.4209723,13.1795275
+08010405,Berlin-Wannsee,38,Defekt an der Strecke,1,52.4209723,13.1795275
+08000036,Bielefeld Hbf,31,Bauarbeiten,1,52.029261,8.532722
+08000036,Bielefeld Hbf,40,Stellwerksstoerung/-ausfall,1,52.029261,8.532722
+08000038,Bietigheim-Bissingen,37,Defekt am Wagen,1,48.947933,9.137557
+08000038,Bietigheim-Bissingen,50,Kurzfristige Erkrankung von Personal,1,48.947933,9.137557
+08000041,Bochum Hbf,31,Bauarbeiten,1,51.478609,7.223275
+08000044,Bonn Hbf,49,Kurzfristiger Personalausfall,1,50.732008,7.097136
+08000044,Bonn Hbf,31,Bauarbeiten,1,50.732008,7.097136
+08000044,Bonn Hbf,64,Weichenstoerung,1,50.732008,7.097136
+08000049,Braunschweig Hbf,34,Signalstoerung,1,52.252218,10.540295
+08000049,Braunschweig Hbf,31,Bauarbeiten,1,52.252218,10.540295
+08000049,Braunschweig Hbf,64,Weichenstoerung,1,52.252218,10.540295
+08000049,Braunschweig Hbf,49,Kurzfristiger Personalausfall,1,52.252218,10.540295
+08000050,Bremen Hbf,37,Defekt am Wagen,1,53.083481,8.813834
+08000050,Bremen Hbf,49,Kurzfristiger Personalausfall,1,53.083481,8.813834
+08000055,Bruchsal,36,Defekt am Zug,1,49.124622,8.589649
+08010184,Chemnitz Hbf,34,Signalstoerung,1,50.839696,12.930877
+08010184,Chemnitz Hbf,31,Bauarbeiten,1,50.839696,12.930877
+08010184,Chemnitz Hbf,40,Stellwerksstoerung/-ausfall,1,50.839696,12.930877
+08010073,Cottbus Hbf,34,Signalstoerung,1,51.750957,14.324162
+08000068,Darmstadt Hbf,37,Defekt am Wagen,1,49.872503,8.629636
+08000080,Dortmund Hbf,37,Defekt am Wagen,1,51.517896,7.45929
+08000080,Dortmund Hbf,50,Kurzfristige Erkrankung von Personal,1,51.517896,7.45929
+08010085,Dresden Hbf,31,Bauarbeiten,1,51.040563,13.732035
+08010085,Dresden Hbf,64,Weichenstoerung,1,51.040563,13.732035
+08010085,Dresden Hbf,34,Signalstoerung,1,51.040563,13.732035
+08010085,Dresden Hbf,49,Kurzfristiger Personalausfall,1,51.040563,13.732035
+08010089,Dresden-Neustadt,49,Kurzfristiger Personalausfall,1,51.065899,13.740701
+08010089,Dresden-Neustadt,34,Signalstoerung,1,51.065899,13.740701
+08010101,Erfurt Hbf,31,Bauarbeiten,1,50.972551,11.038499
+08000098,Essen Hbf,50,Kurzfristige Erkrankung von Personal,1,51.451355,7.014793
+08011201,Flughafen BER,49,Kurzfristiger Personalausfall,1,52.3648038,13.5119498
+08011201,Flughafen BER,38,Defekt an der Strecke,1,52.3648038,13.5119498
+08098105,Frankfurt (Main) Hbf,50,Kurzfristige Erkrankung von Personal,1,50.107145,8.663789
+08002041,Frankfurt (Main) Süd,37,Defekt am Wagen,1,50.099365,8.686457
+08010113,Frankfurt (Oder),36,Defekt am Zug,1,52.336416,14.546496
+08010113,Frankfurt (Oder),31,Bauarbeiten,1,52.336416,14.546496
+08010113,Frankfurt (Oder),34,Signalstoerung,1,52.336416,14.546496
+08000107,Freiburg (Breisgau) Hbf,38,Defekt an der Strecke,1,47.997697,7.84117
+08000115,Fulda,31,Bauarbeiten,1,50.554723,9.683977
+08000115,Fulda,64,Weichenstoerung,1,50.554723,9.683977
+08000118,Gelsenkirchen Hbf,50,Kurzfristige Erkrankung von Personal,1,51.504903,7.102455
+08000118,Gelsenkirchen Hbf,40,Stellwerksstoerung/-ausfall,1,51.504903,7.102455
+08000118,Gelsenkirchen Hbf,36,Defekt am Zug,1,51.504903,7.102455
+08000124,Gießen,31,Bauarbeiten,1,50.579059,8.661462
+08000128,Göttingen,40,Stellwerksstoerung/-ausfall,1,51.536815,9.926072
+08000128,Göttingen,49,Kurzfristiger Personalausfall,1,51.536815,9.926072
+08000128,Göttingen,31,Bauarbeiten,1,51.536815,9.926072
+08000128,Göttingen,34,Signalstoerung,1,51.536815,9.926072
+08010159,Halle (Saale) Hbf,50,Kurzfristige Erkrankung von Personal,1,51.477509,11.987085
+08002553,Hamburg-Altona,34,Signalstoerung,1,53.552695,9.935175
+08002553,Hamburg-Altona,40,Stellwerksstoerung/-ausfall,1,53.552695,9.935175
+08098147,Hamburg-Harburg,64,Weichenstoerung,1,53.455908,9.991701
+08000147,Hamburg-Harburg,64,Weichenstoerung,1,53.455908,9.991701
+08000149,Hamm (Westf) Hbf,31,Bauarbeiten,1,51.678078,7.807821
+08000149,Hamm (Westf) Hbf,40,Stellwerksstoerung/-ausfall,1,51.678078,7.807821
+08000149,Hamm (Westf) Hbf,37,Defekt am Wagen,1,51.678078,7.807821
+08000150,Hanau Hbf,37,Defekt am Wagen,1,50.120953,8.929
+08000152,Hannover Hbf,37,Defekt am Wagen,1,52.376761,9.741021
+08000156,Heidelberg Hbf,38,Defekt an der Strecke,1,49.403567,8.675442
+08000156,Heidelberg Hbf,40,Stellwerksstoerung/-ausfall,1,49.403567,8.675442
+08000162,Herford,64,Weichenstoerung,1,52.119609,8.663643
+08000189,Kaiserslautern Hbf,38,Defekt an der Strecke,1,49.436137,7.768716
+08000189,Kaiserslautern Hbf,40,Stellwerksstoerung/-ausfall,1,49.436137,7.768716
+08000193,Kassel Hbf,31,Bauarbeiten,1,51.31826,9.489501
+08000193,Kassel Hbf,49,Kurzfristiger Personalausfall,1,51.31826,9.489501
+08000193,Kassel Hbf,38,Defekt an der Strecke,1,51.31826,9.489501
+08003200,Kassel-Wilhelmshöhe,40,Stellwerksstoerung/-ausfall,1,51.313114,9.446898
+08000199,Kiel Hbf,64,Weichenstoerung,1,54.314985,10.131976
+08000199,Kiel Hbf,34,Signalstoerung,1,54.314985,10.131976
+08000206,Koblenz Hbf,40,Stellwerksstoerung/-ausfall,1,50.350929,7.588345
+08000206,Koblenz Hbf,49,Kurzfristiger Personalausfall,1,50.350929,7.588345
+08000207,Köln Hbf,50,Kurzfristige Erkrankung von Personal,1,50.94303,6.958729
+08000217,Landshut (Bay) Hbf,64,Weichenstoerung,1,48.547492,12.13593
+08000217,Landshut (Bay) Hbf,50,Kurzfristige Erkrankung von Personal,1,48.547492,12.13593
+08010205,Leipzig Hbf,64,Weichenstoerung,1,51.3454712,12.3820639
+08098205,Leipzig Hbf,38,Defekt an der Strecke,1,51.3454712,12.3820639
+08098205,Leipzig Hbf,34,Signalstoerung,1,51.3454712,12.3820639
+08010205,Leipzig Hbf,49,Kurzfristiger Personalausfall,1,51.3454712,12.3820639
+08010205,Leipzig Hbf,37,Defekt am Wagen,1,51.3454712,12.3820639
+08098205,Leipzig Hbf,49,Kurzfristiger Personalausfall,1,51.3454712,12.3820639
+08010205,Leipzig Hbf,40,Stellwerksstoerung/-ausfall,1,51.3454712,12.3820639
+08010205,Leipzig Hbf,34,Signalstoerung,1,51.3454712,12.3820639
+08000236,Ludwigshafen (Rhein) Hbf,50,Kurzfristige Erkrankung von Personal,1,49.477987,8.433402
+08000236,Ludwigshafen (Rhein) Hbf,49,Kurzfristiger Personalausfall,1,49.477987,8.433402
+08000236,Ludwigshafen (Rhein) Hbf,37,Defekt am Wagen,1,49.477987,8.433402
+08000236,Ludwigshafen (Rhein) Hbf,38,Defekt an der Strecke,1,49.477987,8.433402
+08000238,Lüneburg,38,Defekt an der Strecke,1,53.249656,10.41989
+08000238,Lüneburg,49,Kurzfristiger Personalausfall,1,53.249656,10.41989
+08000238,Lüneburg,34,Signalstoerung,1,53.249656,10.41989
+08010224,Magdeburg Hbf,37,Defekt am Wagen,1,52.130349,11.626891
+08010224,Magdeburg Hbf,34,Signalstoerung,1,52.130349,11.626891
+08010224,Magdeburg Hbf,38,Defekt an der Strecke,1,52.130349,11.626891
+08000240,Mainz Hbf,50,Kurzfristige Erkrankung von Personal,1,50.001117,8.25872
+08098262,München Hbf,37,Defekt am Wagen,1,48.140232,11.558335
+08098263,München Hbf,50,Kurzfristige Erkrankung von Personal,1,48.140232,11.558335
+08000261,München Hbf,50,Kurzfristige Erkrankung von Personal,1,48.140232,11.558335
+08098262,München Hbf,64,Weichenstoerung,1,48.140232,11.558335
+08098261,München Hbf,38,Defekt an der Strecke,1,48.140232,11.558335
+08098261,München Hbf,36,Defekt am Zug,1,48.140232,11.558335
+08000261,München Hbf,40,Stellwerksstoerung/-ausfall,1,48.140232,11.558335
+08004158,München-Pasing,37,Defekt am Wagen,1,48.149852,11.461872
+08000263,Münster (Westf) Hbf,40,Stellwerksstoerung/-ausfall,1,51.956566,7.635715
+08000263,Münster (Westf) Hbf,50,Kurzfristige Erkrankung von Personal,1,51.956566,7.635715
+08000263,Münster (Westf) Hbf,49,Kurzfristiger Personalausfall,1,51.956566,7.635715
+08000271,Neumünster,36,Defekt am Zug,1,54.075752,9.979816
+08000271,Neumünster,50,Kurzfristige Erkrankung von Personal,1,54.075752,9.979816
+08000274,Neuss Hbf,64,Weichenstoerung,1,51.204351,6.684527
+08000274,Neuss Hbf,40,Stellwerksstoerung/-ausfall,1,51.204351,6.684527
+08000275,Neustadt (Weinstr) Hbf,38,Defekt an der Strecke,1,49.349553,8.140757
+08000275,Neustadt (Weinstr) Hbf,40,Stellwerksstoerung/-ausfall,1,49.349553,8.140757
+08000284,Nürnberg Hbf,64,Weichenstoerung,1,49.445616,11.082989
+08000286,Oberhausen Hbf,40,Stellwerksstoerung/-ausfall,1,51.474878,6.851588
+08000290,Offenburg,40,Stellwerksstoerung/-ausfall,1,48.476475,7.946723
+08000291,Oldenburg (Oldb) Hbf,31,Bauarbeiten,1,53.144323,8.222713
+08000294,Osnabrück Hbf,34,Signalstoerung,1,52.272851,8.061781
+08000294,Osnabrück Hbf,40,Stellwerksstoerung/-ausfall,1,52.272851,8.061781
+08000297,Paderborn Hbf,49,Kurzfristiger Personalausfall,1,51.712979,8.740505
+08000299,Pforzheim Hbf,64,Weichenstoerung,1,48.894152,8.703099
+08000302,Plochingen,49,Kurzfristiger Personalausfall,1,48.71308,9.41081
+08000309,Regensburg Hbf,64,Weichenstoerung,1,49.011672,12.099617
+08000320,Rosenheim,49,Kurzfristiger Personalausfall,1,47.850018,12.119202
+08000320,Rosenheim,37,Defekt am Wagen,1,47.850018,12.119202
+08000320,Rosenheim,38,Defekt an der Strecke,1,47.850018,12.119202
+08010304,Rostock Hbf,31,Bauarbeiten,1,54.078246,12.131079
+08010304,Rostock Hbf,37,Defekt am Wagen,1,54.078246,12.131079
+08000323,Saarbrücken Hbf,49,Kurzfristiger Personalausfall,1,49.241065,6.991021
+08000323,Saarbrücken Hbf,64,Weichenstoerung,1,49.241065,6.991021
+08000073,Singen (Hohentwiel),40,Stellwerksstoerung/-ausfall,1,47.758438,8.840383
+08000073,Singen (Hohentwiel),50,Kurzfristige Erkrankung von Personal,1,47.758438,8.840383
+08000096,Stuttgart Hbf,40,Stellwerksstoerung/-ausfall,1,48.784084,9.181635
+08000134,Trier Hbf,34,Signalstoerung,1,49.756846,6.652453
+08000141,Tübingen Hbf,34,Signalstoerung,1,48.515811,9.055407
+08000141,Tübingen Hbf,50,Kurzfristige Erkrankung von Personal,1,48.515811,9.055407
+08000168,Uelzen,37,Defekt am Wagen,1,52.969781,10.553053
+08000168,Uelzen,34,Signalstoerung,1,52.969781,10.553053
+08000170,Ulm Hbf,40,Stellwerksstoerung/-ausfall,1,48.399437,9.982227
+08010366,Weimar,36,Defekt am Zug,1,50.991487,11.326458
+08010366,Weimar,31,Bauarbeiten,1,50.991487,11.326458
+08000250,Wiesbaden Hbf,50,Kurzfristige Erkrankung von Personal,1,50.070791,8.243731
+08006552,Wolfsburg Hbf,49,Kurzfristiger Personalausfall,1,52.429498,10.787784
+08006552,Wolfsburg Hbf,31,Bauarbeiten,1,52.429498,10.787784
+08006552,Wolfsburg Hbf,38,Defekt an der Strecke,1,52.429498,10.787784
+08006552,Wolfsburg Hbf,34,Signalstoerung,1,52.429498,10.787784
+08000257,Worms Hbf,40,Stellwerksstoerung/-ausfall,1,49.63494,8.356448
+08000257,Worms Hbf,64,Weichenstoerung,1,49.63494,8.356448
+08000257,Worms Hbf,38,Defekt an der Strecke,1,49.63494,8.356448
+08000266,Wuppertal Hbf,50,Kurzfristige Erkrankung von Personal,1,51.254363,7.149543
+08000260,Würzburg Hbf,34,Signalstoerung,1,49.801796,9.93578

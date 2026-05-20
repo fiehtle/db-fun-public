@@ -1,0 +1,13 @@
+{
+  "year": 2025,
+  "month": 7,
+  "daily_files": 31,
+  "fchg_documents": 16368,
+  "messages_total": 10710052,
+  "message_types_unique": 8,
+  "reason_categories_unique": 9,
+  "reason_codes_unique": 96,
+  "pct_with_category": 0.4002201856723011,
+  "pct_with_code": 0.5447732653398881,
+  "xml_parse_errors": 0
+}

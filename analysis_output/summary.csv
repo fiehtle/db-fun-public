@@ -1,0 +1,2 @@
+n_events,n_canceled,cancel_rate,avg_delay_min,p50_delay_min,p90_delay_min,p99_delay_min,over_5m_rate,over_15m_rate,over_30m_rate,early_event_rate,unique_eva,unique_train_types
+49014033,2153212,0.04393052087756174,3.5987278786057044,1.0,9.0,39.0,0.17069835897813185,0.05038261185322171,0.016445269867917216,0.013062891600860512,5375,106

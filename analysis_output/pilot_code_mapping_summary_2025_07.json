@@ -1,0 +1,15 @@
+{
+  "total_code_occurrences": 5834550,
+  "mapped_code_occurrences": 3112461,
+  "coverage_by_occurrence": 0.5334534797028049,
+  "unique_codes_in_pilot": 96,
+  "unique_codes_mapped": 91,
+  "unmapped_codes": [
+    "0",
+    "1000",
+    "1001",
+    "29",
+    "27"
+  ],
+  "source": "https://github.com/klegul/db-iris (Model.kt MessageType enum)"
+}

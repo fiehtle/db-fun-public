@@ -1,0 +1,11 @@
+{
+  "rides_with_trace": 5177,
+  "origin_stop_events": 16627,
+  "downstream_inherited_stops": 12810,
+  "route_segments_drawn": 44096,
+  "unique_origin_points": 694,
+  "unique_segments": 4910,
+  "origin_points_with_coords": 694,
+  "segments_with_coords": 4883,
+  "coord_cache_entries": 1653
+}

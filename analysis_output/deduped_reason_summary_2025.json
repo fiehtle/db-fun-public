@@ -1,0 +1,21 @@
+{
+  "total_occurrences": 56168646,
+  "total_unique_message_ids": 9091187,
+  "unique_codes": 97,
+  "message_id_code_conflicts": 18038,
+  "available_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "first_path": "raw_data/year=2025/month=1/day=1/data.parquet",
+  "last_path": "raw_data/year=2025/month=11/day=11/data.parquet"
+}

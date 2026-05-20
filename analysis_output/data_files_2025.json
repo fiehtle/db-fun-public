@@ -1,0 +1,30 @@
+{
+  "source_hf_files": [
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-01.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-02.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-03.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-04.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-05.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-06.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-07.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-08.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-09.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-10.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-11.parquet",
+    "hf://datasets/piebro/deutsche-bahn-data/monthly_processed_data/data-2025-12.parquet"
+  ],
+  "local_cache_files": [
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-01.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-02.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-03.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-04.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-05.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-06.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-07.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-08.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-09.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-10.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-11.parquet",
+    "/Users/vietle/.cache/huggingface/hub/datasets--piebro--deutsche-bahn-data/snapshots/f422c9ce1c7d5e6a6852468bdf77587abe447019/monthly_processed_data/data-2025-12.parquet"
+  ]
+}
